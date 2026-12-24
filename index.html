@@ -1,0 +1,208 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Santa's Christmas Stocking 🎄</title>  
+  <link rel="stylesheet" href="style.css">  
+</head>  <body>  <div class="snow-container" id="snow"></div>  <main class="app">    <header class="top-header">  
+    <p>✦ NORTH POLE POSTAL SERVICE ✦</p>  
+    <h1>Dear 西红柿 ji aka Santa! <span>🎅</span></h1>  
+    <p class="subtitle">A little Christmas request awaits...</p>  
+  </header>    <!-- WELCOME SCREEN -->    <section id="welcome" class="screen active">  <div class="card">  
+
+  <div class="stocking-wrap" onclick="openStocking()">  
+    <svg viewBox="0 0 200 210" class="stocking">  
+      <path d="M76 35 V18 Q76 5 90 5 Q104 5 104 18 V35"  
+        fill="none" stroke="#d6b47a" stroke-width="7"  
+        stroke-linecap="round"/>  
+
+      <path d="M48 35 L130 35 L130 135  
+        Q130 158 151 158 L169 158  
+        Q188 158 188 174 Q188 192 168 192  
+        L91 192 Q53 192 48 160 Z"  
+        fill="#a52e35" stroke="#78202a" stroke-width="4"/>  
+
+      <rect x="43" y="32" width="92" height="27"  
+        rx="5" fill="#fff0d8" stroke="#d9c5a7" stroke-width="3"/>  
+
+      <path d="M54 33 V57 M69 33 V57 M84 33 V57  
+        M99 33 V57 M114 33 V57 M129 33 V57"  
+        stroke="#ddc7a6" stroke-width="2"/>  
+
+      <path d="M91 91 L96 103 L109 104 L99 112  
+        L102 125 L91 118 L80 125 L83 112  
+        L73 104 L86 103 Z"  
+        fill="#f5d58c"/>  
+
+      <circle cx="130" cy="76" r="5" fill="#e9c46a"/>  
+    </svg>  
+    <p class="tap-hint">✦ Tap the stocking ✦</p>  
+  </div>  
+
+  <h2>My Christmas Stocking</h2>  
+
+  <p class="intro">  
+    Hello Santa! I've been a good person this year.  
+    Well... mostly. 🤭  
+  </p>  
+
+  <p class="hint">Your Christmas duty starts here.</p>  
+
+  <button onclick="openStocking()">  
+    Open my stocking 🎁  
+  </button>  
+
+</div>
+
+  </section>    <!-- SANTA MESSAGE SCREEN -->    <section id="giftReveal" class="screen">  <div class="card reveal-card">  
+
+  <div class="letter-icon">🎅📜</div>  
+
+  <p class="eyebrow">A MESSAGE FOR SANTA</p>  
+
+  <h2>Wishlist Ready! 🎄</h2>  
+
+  <p class="message">  
+    Dear Santa, I've sent my Christmas wishlist your way!  
+    Take a look and decide which wishes you're willing to grant!  
+  </p>  
+
+  <button onclick="showWishlist()">  
+    Open the wishlist 🎁  
+  </button>  
+
+</div>
+
+  </section>    <!-- WISHLIST SCREEN -->    <section id="wishlist" class="screen">  <div class="card">  
+
+  <p class="stamp">✦ OFFICIAL CHRISTMAS WISHLIST ✦</p>  
+
+  <h2>My Little Demands 💌</h2>  
+
+  <p class="intro">Dear Santa, here's what I'd love this Christmas!</p>  
+
+  <div class="wish">  
+    <span>🎁</span>  
+    <div>  
+      <strong>Gift Request #1</strong>  
+      <p>Aap kurta guy ko wo reel dm karengi</p>  
+    </div>  
+  </div>  
+
+  <div class="wish">  
+    <span>🍫</span>  
+    <div>  
+      <strong>Gift Request #2</strong>  
+      <p>Aap Banda banaengi</p>  
+    </div>  
+  </div>  
+
+  <div class="wish">  
+    <span>✨</span>  
+    <div>  
+      <strong>Surprise Request#3</strong>  
+      <p>Aap kisi ko prank call karengi</p>  
+    </div>  
+  </div>  
+
+  <div class="wish">  
+    <span>💌</span>  
+    <div>  
+      <strong>Surprise Request #4</strong>  
+      <p>Meri koi bhi ek baat manengi</p>  
+    </div>  
+  </div>  
+
+  <p class="note">  
+    P.S. Empty stockings are strictly prohibited under Christmas law. 😂  
+  </p>  
+
+  <h3>Now, Santa... it's your decision!</h3>  
+
+  <button onclick="approveAll()">Accept all my wishes! 🎁</button>  
+
+  <button class="secondary" onclick="showChoices()">  
+    Let me choose! 🤔  
+  </button>  
+
+  <button class="deny-button" onclick="denyAll()">  
+    Deny All 😂  
+  </button>  
+
+</div>
+
+  </section>    <!-- PARTIAL APPROVAL SCREEN -->    <section id="choices" class="screen">  <div class="card">  
+
+  <p class="stamp">✦ SANTA'S APPROVAL DESK ✦</p>  
+
+  <h2>Choose your wishes! 🎅</h2>  
+
+  <p class="intro">  
+    Alright Santa, choose which gifts and surprises you want to grant.  
+  </p>  
+
+  <label class="choice">  
+    <input type="checkbox" value="A surprise gift of your choice">  
+    <span>🎁 A surprise gift of your choice</span>  
+  </label>  
+
+  <label class="choice">  
+    <input type="checkbox" value="Something sweet">  
+    <span>🍫 Something sweet</span>  
+  </label>  
+
+  <label class="choice">  
+    <input type="checkbox" value="A little unexpected happiness">  
+    <span>✨ A little unexpected happiness</span>  
+  </label>  
+
+  <label class="choice">  
+    <input type="checkbox" value="A thoughtful little gesture">  
+    <span>💌 A thoughtful little gesture</span>  
+  </label>  
+
+  <button onclick="confirmChoices()">Confirm my decisions ✓</button>  
+
+  <button class="secondary" onclick="backToWishlist()">  
+    Go back ↩  
+  </button>  
+
+</div>
+
+  </section>    <!-- FINAL SCREEN -->    <section id="final" class="screen">  <div class="card final-card">  
+
+  <div class="final-icon">🎄❤️🎁</div>  
+
+  <h2 id="resultTitle">Santa's Decision!</h2>  
+
+  <p id="resultMessage"></p>  
+
+  <div id="approvedList"></div>  
+
+  <p class="note">  
+    Christmas delivery deadline: 25 December! 🎅  
+  </p>  
+
+  <h3>HO HO HO! ❤️</h3>  
+
+</div>
+
+  </section>    <!-- FUNNY POPUP -->    <div id="popup" class="popup hidden">  <div class="popup-card">  
+
+  <div class="final-icon">🚫😂</div>  
+
+  <h2>Nice try, Santa!</h2>  
+
+  <p>  
+    But this option does not exist.  
+    You have to grant at least some wishes!  
+  </p>  
+
+  <button onclick="closePopup()">Okay, fine! 🤭</button>  
+
+</div>
+
+  </div>    <footer>Made with Christmas magic & a little greed ❤️</footer>  </main>  
+  <script src="script.js"></script>
+</body>  
+</html>
